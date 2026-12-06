@@ -1,0 +1,12 @@
+/widsdatathon2025.zip
+/widsdatathon2025/
+/data/
+/rollno_code/data/
+/rollno_code/widsdatathon2025.zip
+/_audit_run/
+/.qodo/
+**/__pycache__/
+.ipynb_checkpoints/
+**/outputs/submission.csv
+**/outputs/holdout_ids.csv
+**/outputs/cv_folds.csv

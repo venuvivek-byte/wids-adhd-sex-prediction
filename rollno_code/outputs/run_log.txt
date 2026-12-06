@@ -1,0 +1,12 @@
+Three independent Jupyter kernels executing run_all.ipynb
+Run	Date (IST)	Held-out project score
+1	2026-12-05	0.778
+2	2026-12-05	0.778
+3	2026-12-05	0.778
+Score range 0.000
+Byte-identical scores, submission and split files: True
+SHA-256 table1.csv e3dec95f56d93c72a295420573bf13d0207411100e9c21a9993d2e2a094eeb01
+SHA-256 table2.csv caa7409ce961031f20524b8b25b20810d30081e503114b90c0ff67184b507308
+SHA-256 submission.csv b3574b8eef2583fa27099663ea7526d92a79160a7cf83fcbedf17cc8e8aaabba
+SHA-256 holdout_ids.csv 018a9a1c6bb2cd6d6b69f97ffdfe1dda9db347ba45208f8bcc2037022be0beba
+SHA-256 cv_folds.csv 18f4a50e85d7b178d8a62a6c7079e87d2cda29d9dcd18390ac8c38dcfdf0821f

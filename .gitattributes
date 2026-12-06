@@ -1,0 +1,4 @@
+*.pdf binary
+*.pptx binary
+*.zip binary
+rollno_code/outputs/*.csv -text

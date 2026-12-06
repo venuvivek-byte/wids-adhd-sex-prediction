@@ -1,0 +1,213 @@
+{
+  "seed": 42,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "threads": 2,
+  "python": "3.13.9",
+  "winning_strategy": "Stacking",
+  "outer_folds_settings": [
+    {
+      "outer_fold": 1,
+      "l2_tuned_c": 0.3,
+      "members": [
+        "Elastic net",
+        "RBF SVM",
+        "ExtraTrees",
+        "LightGBM"
+      ],
+      "weight_by_member": {
+        "Elastic net": 0.27182583504078645,
+        "RBF SVM": 0.24379140571753552,
+        "ExtraTrees": 0.22744288797189316,
+        "LightGBM": 0.2569398712697849
+      },
+      "thresholds_adhd_then_sex": {
+        "L2 tuned": [
+          0.1,
+          0.30000000000000004
+        ],
+        "Simple average": [
+          0.30000000000000004,
+          0.325
+        ],
+        "Weighted average": [
+          0.30000000000000004,
+          0.325
+        ],
+        "Stacking": [
+          0.42500000000000004,
+          0.275
+        ]
+      }
+    },
+    {
+      "outer_fold": 2,
+      "l2_tuned_c": 0.03,
+      "members": [
+        "L2 balanced",
+        "RBF SVM",
+        "ExtraTrees",
+        "LightGBM"
+      ],
+      "weight_by_member": {
+        "L2 balanced": 0.2602739841321866,
+        "RBF SVM": 0.24752422229405704,
+        "ExtraTrees": 0.23229016179107362,
+        "LightGBM": 0.2599116317826828
+      },
+      "thresholds_adhd_then_sex": {
+        "L2 tuned": [
+          0.17500000000000002,
+          0.35
+        ],
+        "Simple average": [
+          0.25,
+          0.25
+        ],
+        "Weighted average": [
+          0.25,
+          0.25
+        ],
+        "Stacking": [
+          0.375,
+          0.35
+        ]
+      }
+    },
+    {
+      "outer_fold": 3,
+      "l2_tuned_c": 0.03,
+      "members": [
+        "L2 balanced",
+        "RBF SVM",
+        "ExtraTrees",
+        "LightGBM"
+      ],
+      "weight_by_member": {
+        "L2 balanced": 0.2645127750320556,
+        "RBF SVM": 0.25199035751483234,
+        "ExtraTrees": 0.22303421667942963,
+        "LightGBM": 0.2604626507736824
+      },
+      "thresholds_adhd_then_sex": {
+        "L2 tuned": [
+          0.15000000000000002,
+          0.30000000000000004
+        ],
+        "Simple average": [
+          0.35,
+          0.17500000000000002
+        ],
+        "Weighted average": [
+          0.30000000000000004,
+          0.17500000000000002
+        ],
+        "Stacking": [
+          0.475,
+          0.30000000000000004
+        ]
+      }
+    },
+    {
+      "outer_fold": 4,
+      "l2_tuned_c": 0.03,
+      "members": [
+        "L2 balanced",
+        "RBF SVM",
+        "ExtraTrees",
+        "LightGBM"
+      ],
+      "weight_by_member": {
+        "L2 balanced": 0.26863942193567153,
+        "RBF SVM": 0.24001996636601877,
+        "ExtraTrees": 0.22997951888222684,
+        "LightGBM": 0.2613610928160828
+      },
+      "thresholds_adhd_then_sex": {
+        "L2 tuned": [
+          0.25,
+          0.30000000000000004
+        ],
+        "Simple average": [
+          0.30000000000000004,
+          0.30000000000000004
+        ],
+        "Weighted average": [
+          0.30000000000000004,
+          0.30000000000000004
+        ],
+        "Stacking": [
+          0.35,
+          0.325
+        ]
+      }
+    },
+    {
+      "outer_fold": 5,
+      "l2_tuned_c": 0.03,
+      "members": [
+        "Elastic net",
+        "RBF SVM",
+        "ExtraTrees",
+        "LightGBM"
+      ],
+      "weight_by_member": {
+        "Elastic net": 0.2638656657322314,
+        "RBF SVM": 0.2517334473402106,
+        "ExtraTrees": 0.23000409173137162,
+        "LightGBM": 0.25439679519618646
+      },
+      "thresholds_adhd_then_sex": {
+        "L2 tuned": [
+          0.17500000000000002,
+          0.30000000000000004
+        ],
+        "Simple average": [
+          0.30000000000000004,
+          0.25
+        ],
+        "Weighted average": [
+          0.30000000000000004,
+          0.25
+        ],
+        "Stacking": [
+          0.35,
+          0.35
+        ]
+      }
+    }
+  ],
+  "frozen_settings": {
+    "l2_tuned_c": 0.3,
+    "members": [
+      "Elastic net",
+      "RBF SVM",
+      "ExtraTrees",
+      "LightGBM"
+    ],
+    "weight_by_member": {
+      "Elastic net": 0.2611856221083807,
+      "RBF SVM": 0.2432103838037725,
+      "ExtraTrees": 0.23991254323708402,
+      "LightGBM": 0.2556914508507629
+    },
+    "thresholds_adhd_then_sex": {
+      "L2 tuned": [
+        0.1,
+        0.15000000000000002
+      ],
+      "Simple average": [
+        0.17500000000000002,
+        0.25
+      ],
+      "Weighted average": [
+        0.25,
+        0.25
+      ],
+      "Stacking": [
+        0.42500000000000004,
+        0.30000000000000004
+      ]
+    }
+  }
+}
