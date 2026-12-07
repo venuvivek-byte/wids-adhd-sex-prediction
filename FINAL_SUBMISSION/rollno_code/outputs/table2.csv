@@ -1,0 +1,2 @@
+adhd_f1_weighted,sex_f1_weighted,project_score,adhd_accuracy,sex_accuracy,adhd_tn,adhd_fp,adhd_fn,adhd_tp,sex_tn,sex_fp,sex_fn,sex_tp,male_adhd_n,male_adhd_recall,female_adhd_n,female_adhd_recall
+0.898,0.658,0.778,0.811,0.510,34,42,4,163,48,112,7,76,117,0.983,50,0.960

@@ -1,0 +1,39 @@
+ARCHIVED FINAL ENSEMBLE REPRODUCIBILITY PROOF
+Scope: Three fresh IPython kernels evaluated the same corrected stack on the original holdout.
+The archive was verified against all three saved run folders. These are historical scores.
+Run	Date (IST)	Held-out project score	Execution
+1	2026-12-06	0.778	Completed and archived
+2	2026-12-06	0.778	Completed and archived
+3	2026-12-06	0.778	Completed and archived
+Score range 0.000. Archived predictions, splits and both result tables matched.
+The historical holdout was not reopened during submission preparation.
+
+FRESH SUBMISSION PREPARATION REPLAYS
+Scope: Complete protected notebook executions used the archived development ledger. No fresh holdout score.
+Run	Finished (IST)	Execution	Holdout
+1	2026-12-07T14:40:52+05:30	Completed and verified	Excluded
+2	2026-12-07T14:40:53+05:30	Completed and verified	Excluded
+3	2026-12-07T14:53:19+05:30	Completed and verified	Excluded
+
+All fresh runs matched the archived fold scores, frozen settings, IDs and competition predictions.
+All 9 verified output files matched across fresh replays.
+Figure 2 in the preparation replays used the archived aggregate confusion matrices.
+Environment: Windows-11-10.0.26300-SP0, Python 3.13.9, seed 42, 2 BLAS threads.
+Kernel startup warnings concerned Windows event-loop compatibility and profile-directory permissions.
+The pinned SVC probability path may emit a future deprecation warning. No metric differences were observed.
+
+Pinned versions: numpy==2.3.5, pandas==2.3.3, scikit-learn==1.9.1, scipy==1.16.3, joblib==1.5.2, threadpoolctl==3.5.0, lightgbm==4.7.0, openpyxl==3.1.5, matplotlib==3.11.2, ipykernel==6.31.0, jupyter-core==5.8.1, nbformat==5.10.4, nbclient==0.10.2, Pillow==12.0.0
+
+Fresh output SHA-256:
+0048fc60c9faa7fa4ef7a0c0a963842676984c5107d3a73847e29997e0f64ba4  table1.csv
+b3574b8eef2583fa27099663ea7526d92a79160a7cf83fcbedf17cc8e8aaabba  submission.csv
+018a9a1c6bb2cd6d6b69f97ffdfe1dda9db347ba45208f8bcc2037022be0beba  holdout_ids.csv
+18f4a50e85d7b178d8a62a6c7079e87d2cda29d9dcd18390ac8c38dcfdf0821f  cv_folds.csv
+e94fa77c9fe1e34c276de16e085c100c11479e7989d54dbda29e70b5c443ad53  fold_scores.csv
+da42fbe4ea66c7e9f8b56778e9b3892070c5e35744064055ce35f2e34fee5111  model_settings.json
+bef0a580ba1a730a2bb5fae1a387d7c314b54082bdf58f653ccfabd6cc25a32a  figures/figure1_scores.png
+7eb30eb9ea3b4c0d5b87bc75d77d2f4f458fcfeb17d69d22ea266f1471f5563c  figures/figure2_confusion.png
+35f54fbbda59602e0009bcc847b0fb23ef446b64f4f240fe4e5e10cc986e8028  figures/figure3_ablation.png
+
+Archived Table 2 SHA-256: caa7409ce961031f20524b8b25b20810d30081e503114b90c0ff67184b507308
+The human-facing Table 1 uses new display headers and mean ± SD cells. Its underlying fold scores match the archive.
